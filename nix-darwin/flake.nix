@@ -156,6 +156,7 @@
               "aside"
               "balenaetcher"
               "chatgpt"
+              "claude"
               "claude-code"
               "cloudflare-warp"
               "discord"
