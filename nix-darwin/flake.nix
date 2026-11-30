@@ -173,6 +173,7 @@
               "ghostty"
               "google-chrome"
               "hammerspoon"
+              "kimi"
               "linear"
               "logi-options+"
               "microsoft-azure-storage-explorer"
