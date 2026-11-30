@@ -48,6 +48,8 @@
             pkgs-neovim.neovim
             pkgs.act
             pkgs.amass
+            pkgs.apkeep
+            pkgs.apktool
             pkgs.asdf-vm
             pkgs.atlas
             pkgs.awscli2
