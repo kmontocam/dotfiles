@@ -10,7 +10,14 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    nix-homebrew.url = "github:zhaofengli-wip/nix-homebrew";
+    nix-homebrew = {
+      url = "github:zhaofengli-wip/nix-homebrew";
+      # the langsmith tap uses manifest_sha256, added in homebrew 7.0.14.
+      inputs.brew-src = {
+        url = "github:Homebrew/brew/7.0.16";
+        flake = false;
+      };
+    };
 
     home-manager = {
       url = "github:nix-community/home-manager";
@@ -261,6 +268,11 @@
               enable = true;
               enableRosetta = true;
               user = "kmontocam";
+              # nix-homebrew gets its default version label from its own lock file.
+              package = nix-homebrew.inputs.brew-src // rec {
+                version = "7.0.16";
+                name = "brew-${version}";
+              };
             };
           }
         ];
