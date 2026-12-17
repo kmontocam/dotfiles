@@ -51,6 +51,14 @@
       "source": "mattpocock/skills",
       "sourceType": "github"
     },
+    "no-prose": {
+      "commit": "21fd23b108e61ccfbc99f48a07a3168dbec8e052",
+      "computedHash": "79954e463df80d65c911025fe79886a848dc7b1776fe3161fbdef613c41ea954",
+      "ref": "main",
+      "skillPath": "pstack/skills/no-prose/SKILL.md",
+      "source": "cursor/plugins",
+      "sourceType": "github"
+    },
     "ponytail": {
       "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
       "computedHash": "56d72677aca02689ac89bd48734e8c19b40ab86716d1257eaf5f1238b43cda6b",
@@ -70,6 +78,14 @@
       "computedHash": "0904362ca0f13fc69d88822bb1e7a72f27fd80b992b57ef89ef8a12c3fecce35",
       "skillPath": "plugins/show-me/skills/show-me/SKILL.md",
       "source": "humanlayer/skills",
+      "sourceType": "github"
+    },
+    "technical-writing": {
+      "commit": "21fd23b108e61ccfbc99f48a07a3168dbec8e052",
+      "computedHash": "a073968ea82cfed3e31be2403ff824783d4a342b2fac551532df0d6c76f51af1",
+      "ref": "main",
+      "skillPath": "pstack/skills/technical-writing/SKILL.md",
+      "source": "cursor/plugins",
       "sourceType": "github"
     },
     "to-spec": {
